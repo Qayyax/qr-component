@@ -32,8 +32,22 @@ main {
   gap: 40px;
   align-items: center;
   justify-content: center;
+  box-shadow: var(--slate-900);
+}
+
+h1 {
+  font-weight: 700;
+  color: var(--slate-900);
+  margin-bottom: 20px;
+}
+
+p {
+  color: var(--slate-500);
+  margin-bottom: 40px;
 }
 
 img {
   border-radius: 15px;
+  max-width: 100%;
+  height: auto;
 }
